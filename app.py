@@ -276,8 +276,6 @@ if uploaded_files:
     else:
         st.success("No exact duplicates found.")
 
-    # ---------------- AI PLAN ----------------
-
     st.divider()
     st.subheader("🧠 Let the sloth do it")
 
