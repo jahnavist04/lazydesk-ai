@@ -44,8 +44,6 @@ p, label, li, [data-testid="stMarkdownContainer"] p { color: #292323; }
 </style>
 """, unsafe_allow_html=True)
 
-# ---------------- HELPERS ----------------
-
 CATEGORIES = {
     "Documents": [".pdf", ".doc", ".docx", ".txt", ".rtf", ".odt", ".ppt",
                   ".pptx", ".xls", ".xlsx", ".csv", ".md"],
