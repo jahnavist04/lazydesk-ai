@@ -111,7 +111,6 @@ def ollama_ready():
     except Exception:
         return False
 
-
 def ai_suggest(file, category, model):
     """Ask the local model for a clean name + folder. Falls back safely."""
     ext = Path(file.name).suffix
