@@ -163,9 +163,6 @@ def build_zip(rows, files):
     buffer.seek(0)
     return buffer
 
-
-# ---------------- SIDEBAR ----------------
-
 with st.sidebar:
     st.title("🦥 LazyDesk AI")
     st.caption("Your digital decluttering assistant")
