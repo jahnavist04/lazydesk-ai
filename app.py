@@ -202,8 +202,6 @@ uploaded_files = st.file_uploader(
     help="Documents, images, videos, audio, code, or archives.",
 )
 
-# ---------------- ANALYSIS ----------------
-
 if uploaded_files:
 
     records = []
